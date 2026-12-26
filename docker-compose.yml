@@ -1,0 +1,14 @@
+services:
+  danfoss-homekit:
+    build: .
+    container_name: danfoss-homekit
+    restart: unless-stopped
+    # Obligatoire : HomeKit decouvre le pont par mDNS (multicast)
+    network_mode: host
+    environment:
+      - DANFOSS_API_KEY=${DANFOSS_API_KEY}
+      - DANFOSS_API_SECRET=${DANFOSS_API_SECRET}
+      - TZ=Europe/Zurich
+    volumes:
+      # Conserve l'appairage : sans lui, il faut rajouter le pont dans HomeKit
+      - ./data:/data
