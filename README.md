@@ -1,5 +1,5 @@
 # Danfoss-Ally-Homekit-integration
-Integation de thermostat Danfoss Icon2 a Homekit a travers la brdige Danfoss Ally 
+Integation de thermostat Danfoss Icon2 a Homekit a travers la brdige Danfoss Ally.
 # danfoss_homekit : pont HomeKit pour thermostats Danfoss Ally / Icon2
 
 Ce script expose dans l'app Maison d'Apple les thermostats Danfoss Icon2 connectés à une passerelle Danfoss Ally. Il interroge l'API cloud officielle de Danfoss et crée un pont HomeKit avec un thermostat par pièce. Il est écrit en Python avec la bibliothèque [HAP-python](https://github.com/ikalchev/HAP-python).
